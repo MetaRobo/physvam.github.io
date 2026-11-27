@@ -18,9 +18,20 @@ window.PHYSVAM_CONFIG = {
     { number: '2', name: 'Robotics X, Tencent', newRow: true },
     { number: '3', name: 'University of Cambridge' }
   ],
-  arxivUrl: '', // Fill release URLs to activate the four header buttons.
+  arxivUrl: 'https://arxiv.org/abs/2611.26105',
   codeUrl: '',
   datasetUrl: '',
   modelUrl: '',
-  bibtex: ''
+  bibtex: `@misc{yang2026physvamphysicsorientedfuturevalue,
+  title         = {PhysVAM: Physics-oriented Future Value Action Model
+                   for Dynamic Object Manipulation},
+  author        = {Yuxiang Yang and Jingbo Zhang and Jiaru Zhong and
+                   Junliang Chen and Yirui Zhou and Guangming Wang and
+                   Haitao Lin and Huaiyuan Xu and Yi Wang and Lap-Pui Chau},
+  year          = {2026},
+  eprint        = {2611.26105},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2611.26105}
+}`
 };
